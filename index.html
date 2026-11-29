@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8eaf0">
+  <meta name="description" content="A little digital world made just for Novita. Happy birthday!">
+  <title>-fatih</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animation.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <!-- BOOT SCREEN -->
+  <section id="boot-screen" class="screen boot-screen" aria-label="Novita.exe boot screen">
+    <div class="boot-window window-frame">
+      <div class="window-titlebar"><span class="tiny-flower">✿</span><span>NOVITA.EXE — SYSTEM STARTUP</span><span class="window-dots">● ● ●</span></div>
+      <div class="boot-content">
+        <div class="boot-icon" aria-hidden="true">♡</div>
+        <p class="eyebrow">A VERY SPECIAL LITTLE PROGRAM</p>
+        <h1>Novita<span>.exe</span></h1>
+        <p class="muted">Preparing a little world made just for you...</p>
+        <div class="progress-track"><div id="boot-progress" class="progress-fill"></div></div>
+        <p id="boot-status" class="boot-status">Waking up the tiny stars... 0%</p>
+        <button id="boot-enter" class="button button-primary hidden" type="button">Open your little world<span>↗</span></button>
+      </div>
+      <div class="window-footer"><span>♡ -fatih</span><span>Birthday Edition · 30.11.2026</span></div>
+    </div>
+    <p class="boot-note">Best viewed with a little bit of curiosity.</p>
+  </section>
+
+  <!-- WELCOME SCREEN -->
+  <section id="welcome-screen" class="screen welcome-screen hidden" aria-label="Welcome">
+    <div class="welcome-card">
+      <div class="welcome-sparkles" aria-hidden="true">✦　♡　✿</div>
+      <p class="eyebrow">A LITTLE PLACE ON THE INTERNET</p>
+      <h2>For you,<br><em>Novita Cantii.</em></h2>
+      <p class="welcome-copy">I put together a small space for your favorite memories, a few birthday wishes, and some random surprises.</p>
+      <div class="welcome-sticker" aria-hidden="true">✿</div>
+      <button id="enter-museum" class="button button-primary" type="button">Enter the museum <span>♡</span></button>
+      <p class="tiny-note">Tiketnya masuknya gratis kok, syaratnya wajib senyum paling manis dulu yaa imupss! xixixi.</p>
+    </div>
+  </section>
+
+  <!-- MAIN DESKTOP -->
+  <main id="museum-screen" class="museum-screen hidden">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Novita museum home"><span class="brand-mark">✿</span> novita.exe</a>
+      <div class="topbar-center">THE LITTLE MUSEUM <span>·</span> SPECIAL EXHIBITION</div>
+      <div class="topbar-actions">
+        <button id="music-toggle" class="icon-button" type="button" aria-label="Play or pause music" title="Music">♫</button>
+        <button id="sound-toggle" class="icon-button" type="button" aria-label="Toggle sound effects" title="Sound effects">♪</button>
+      </div>
+    </header>
+
+    <section class="desktop-shell" id="home">
+      <div class="desktop-heading">
+        <div>
+          <p class="eyebrow">MONDAY · 30 NOVEMBER 2026</p>
+          <h2>Welcome to your <em>little world.</em></h2>
+          <p class="muted">Take your time. There are tiny things waiting to be discovered.</p>
+        </div>
+        <div class="desktop-sticker" aria-hidden="true"><span>made</span><strong>for<br>you ♡</strong></div>
+      </div>
+
+      <div class="desktop-layout">
+        <nav class="app-grid" aria-label="Museum sections">
+          <button class="app-icon" data-window="gallery-window" type="button"><span class="app-art art-photo">▧</span><span>Memory<br>Gallery</span></button>
+          <button class="app-icon" data-window="archive-window" type="button"><span class="app-art art-mail">✉</span><span>Secret<br>Archive</span></button>
+          <button class="app-icon" data-window="game-window" type="button"><span class="app-art art-game">♡</span><span>Little<br>Playground</span></button>
+          <button class="app-icon" data-window="music-window" type="button"><span class="app-art art-music">♫</span><span>Music<br>Corner</span></button>
+          <button class="app-icon" data-window="wishes-window" type="button"><span class="app-art art-wish">✿</span><span>Birthday<br>Wishes</span></button>
+          <button class="app-icon" data-window="letter-window" type="button"><span class="app-art art-about">♡</span><span>Birthday<br>Letter</span></button>
+          <button class="app-icon" data-window="about-window" type="button"><span class="app-art art-about">♡</span><span>About this<br>museum</span></button>
+        </nav>
+
+        <aside class="desktop-note">
+          <div class="note-tape"></div>
+          <p class="eyebrow">A LITTLE REMINDER</p>
+          <h3>Today is<br>all about you.</h3>
+          <p>May this new chapter bring kind people, good surprises, brave moments, and plenty of reasons to smile.</p>
+          <span class="note-flower">✿</span>
+        </aside>
+      </div>
+
+      <div class="explore-progress"><span>Little discoveries</span><strong id="explore-count">0 / 7 opened</strong><div class="explore-track"><span id="explore-fill"></span></div></div>
+
+      <div class="taskbar">
+        <button id="home-button" class="task-home" type="button"><span>✿</span> Start</button>
+        <div id="taskbar-open" class="taskbar-open" aria-live="polite">The museum is open ♡</div>
+        <div class="taskbar-date">30.11.2026 <span id="clock">11:11</span></div>
+      </div>
+    </section>
+
+    <!-- WINDOWS -->
+    <section class="app-window hidden" id="gallery-window" role="dialog" aria-labelledby="gallery-title" aria-modal="false">
+      <div class="app-titlebar"><span>▧ &nbsp; MEMORY GALLERY</span><button class="close-window" aria-label="Close" type="button">×</button></div>
+      <div class="app-content">
+        <p class="eyebrow">A COLLECTION OF LITTLE MOMENTS</p><h2 id="gallery-title">Memory <em>Gallery</em></h2>
+        <p class="muted">Some moments are small, but somehow they stay with us.</p>
+        <div id="gallery-grid" class="gallery-grid"></div>
+        <p class="helper-text">Klik fotonya ayy kalo mau liat lebii jelas ahahaha.</p>
+      </div>
+    </section>
+
+    <section class="app-window hidden" id="archive-window" role="dialog" aria-labelledby="archive-title" aria-modal="false">
+      <div class="app-titlebar"><span>✉ &nbsp; SECRET ARCHIVE</span><button class="close-window" aria-label="Close" type="button">×</button></div>
+      <div class="app-content">
+        <p class="eyebrow">THREE LITTLE ENVELOPES</p><h2 id="archive-title">A note, <em>just for you.</em></h2>
+        <p class="muted">Open whichever one you feel like. They are all yours.</p>
+        <div id="envelope-list" class="envelope-list"></div>
+        <article id="secret-message" class="letter-paper hidden" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <section class="app-window hidden" id="game-window" role="dialog" aria-labelledby="game-title" aria-modal="false">
+      <div class="app-titlebar"><span>♡ &nbsp; LITTLE PLAYGROUND</span><button class="close-window" aria-label="Close" type="button">×</button></div>
+      <div class="app-content">
+        <p class="eyebrow">A VERY IMPORTANT SCIENTIFIC TEST</p><h2 id="game-title">Catch the <em>little hearts!</em></h2>
+        <p class="muted">Collect as many hearts as you can in 30 seconds. Ready?</p>
+        <div class="game-hud"><span>Score: <strong id="game-score">0</strong></span><span>Time: <strong id="game-time">30</strong>s</span></div>
+        <div id="game-area" class="game-area"><div class="game-intro"><span>♡</span><p>Press start when you're ready!</p></div></div>
+        <div class="game-controls"><button id="game-start" class="button button-primary" type="button">Start playing</button><p id="game-result" class="game-result" aria-live="polite"></p></div>
+      </div>
+    </section>
+
+    <section class="app-window hidden" id="music-window" role="dialog" aria-labelledby="music-title" aria-modal="false">
+      <div class="app-titlebar"><span>♫ &nbsp; MUSIC CORNER</span><button class="close-window" aria-label="Close" type="button">×</button></div>
+      <div class="app-content">
+        <p class="eyebrow">A LITTLE BACKGROUND MUSIC</p><h2 id="music-title">Press play, <em>take a breath.</em></h2>
+        <div class="music-card">
+          <div class="record-art"><div class="record-center">♡</div></div>
+          <div class="music-info"><p class="eyebrow">NOW PLAYING</p><h3 id="track-title">A song for this little day</h3><p id="track-artist" class="muted">Your chosen soundtrack</p>
+            <audio id="birthday-audio" preload="none"></audio>
+            <div class="audio-progress"><span id="audio-progress-fill"></span></div>
+            <div class="audio-controls"><button id="audio-play" class="button button-primary" type="button">▶ Play</button><span id="audio-time" class="tiny-note">00:00</span></div>
+          </div>
+        </div>
+        <p class="helper-text">Semoga Lagunya Pas<code>AHAHAHAHAH ♡</code>.</p>
+      </div>
+    </section>
+
+    <section class="app-window hidden" id="wishes-window" role="dialog" aria-labelledby="wishes-title" aria-modal="false">
+      <div class="app-titlebar"><span>✿ &nbsp; BIRTHDAY WISHES</span><button class="close-window" aria-label="Close" type="button">×</button></div>
+      <div class="app-content wishes-content">
+        <p class="eyebrow">A NEW CHAPTER BEGINS</p><h2 id="wishes-title">A year of <em>good things.</em></h2>
+        <div class="wish-list">
+          <div class="wish-item"><span>☼</span><p>Semoga kesehatan dan ketenangan selalu menyertaimu.</p></div>
+          <div class="wish-item"><span>✿</span><p>Semoga hal-hal yang sedang kamu usahakan perlahan menemukan jalannya.</p></div>
+          <div class="wish-item"><span>☆</span><p>Semoga kamu dikelilingi orang-orang yang tulus dan membuatmu merasa dihargai.</p></div>
+          <div class="wish-item"><span>♡</span><p>Semoga kamu tetap punya ruang untuk tumbuh, beristirahat, tertawa, dan menjadi diri sendiri.</p></div>
+        </div>
+        <p class="closing-wish">You deserve a year filled with little joys. ♡</p>
+      </div>
+    </section>
+
+    <section class="app-window hidden" id="letter-window" role="dialog" aria-labelledby="letter-title" aria-modal="false">
+      <div class="app-titlebar"><span>♡ &nbsp; A LETTER FOR NOVITA</span><button class="close-window" aria-label="Close" type="button">×</button></div>
+      <div class="app-content">
+        <p class="eyebrow">A LITTLE NOTE TO KEEP</p>
+        <article id="birthday-letter" class="letter-paper birthday-letter"></article>
+      </div>
+    </section>
+
+    <section class="app-window hidden" id="about-window" role="dialog" aria-labelledby="about-title" aria-modal="false">
+      <div class="app-titlebar"><span>♡ &nbsp; ABOUT THIS MUSEUM</span><button class="close-window" aria-label="Close" type="button">×</button></div>
+      <div class="app-content">
+        <p class="eyebrow">A TINY DIGITAL EXHIBITION</p><h2 id="about-title">Made with <em>love from Fatih.</em></h2>
+        <p class="about-copy">This little museum was made to celebrate Novita Putri Ayuningtyas — with memories to revisit, notes to keep, and wishes for the year ahead.</p>
+        <div class="about-stamp">NOVITA<br>EDITION<br><span>30 · 11 · 2026</span></div>
+        <p class="tiny-note">Exhibit no. 001 · Semoga kamu syukaa yaa imupss.</p>
+      </div>
+    </section>
+
+    <footer class="museum-footer"><span>THE LITTLE MUSEUM OF NOVITA PUTRI AYUNINGTYAS</span><span></span></footer>
+  </main>
+
+  <!-- PHOTO LIGHTBOX -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close photo">×</button>
+    <button id="lightbox-prev" class="lightbox-nav" type="button" aria-label="Previous photo">‹</button>
+    <figure><img id="lightbox-image" src="" alt="Memory photo"><figcaption id="lightbox-caption"></figcaption></figure>
+    <button id="lightbox-next" class="lightbox-nav" type="button" aria-label="Next photo">›</button>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
